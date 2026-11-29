@@ -2,12 +2,14 @@
 
 # 🌄 KUSKA Ayacucho - Huamanga
 
-**Plataforma que reúne en un solo lugar lo que la ciudad ofrece y lo que sus habitantes necesitan**
+### La ciudad conectada: lo que Ayacucho ofrece y lo que sus habitantes necesitan
 
-[![GitHub Stars](https://img.shields.io/github/stars/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&color=7c3aed)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&color=2563eb)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/forks)
-[![Issues](https://img.shields.io/github/issues/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&color=0891b2)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/issues)
-[![Último cambio](https://img.shields.io/github/last-commit/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&color=059669)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/commits/main)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0891b2&height=180&section=header&text=KUSKA&fontSize=65&fontColor=ffffff&animation=twinkling" width="100%" alt="Banner animado de KUSKA">
+
+[![Stars](https://img.shields.io/github/stars/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&logoColor=white&color=7c3aed)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/stargazers)
+[![Forks](https://img.shields.io/github/forks/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&logoColor=white&color=2563eb)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/forks)
+[![Issues](https://img.shields.io/github/issues/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&logoColor=white&color=0891b2)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/issues)
+[![Último commit](https://img.shields.io/github/last-commit/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=git&logoColor=white&color=059669)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/commits/main)
 
 </div>
 
@@ -15,112 +17,179 @@
 
 ## ✨ Sobre el proyecto
 
-**KUSKA Ayacucho - Huamanga** busca unir en un solo espacio:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 🏪 Productos y servicios locales
+### 🎯 Objetivo
+
+**KUSKA** reúne en un solo lugar:
+
+- 🏪 Comercio y servicios
 - 👥 Personas y organizaciones
 - 📍 Lugares de interés
 - 🤝 Necesidades y oportunidades
-- 🎭 Cultura, turismo y actividades
+- 🎭 Cultura y turismo
+- 🚀 Iniciativas locales
 
-> **Kuska** significa «juntos». KUSKA representa una comunidad que comparte información y crece junta.
+</td>
+<td width="50%" valign="top">
+
+### 🌄 Nuestra visión
+
+Una Ayacucho más conectada, donde cada residente pueda encontrar:
+
+- ✅ Lo que necesita
+- ✅ Lo que ofrece su ciudad
+- ✅ Personas y organizaciones cercanas
+- ✅ Información útil y colaborativa
+
+</td>
+</tr>
+</table>
+
+> **KUSKA** significa «juntos»: una comunidad que comparte, encuentra y crece en conjunto.
 
 ---
 
-## 🎯 Objetivos
+## 📊 Estadísticas dinámicas
 
-- Facilitar el encuentro entre oferta y necesidad.
-- Dar visibilidad a servicios y emprendimientos locales.
-- Compartir información útil sobre Ayacucho - Huamanga.
-- Construir una plataforma accesible y colaborativa.
-- Promover el desarrollo de la comunidad.
-
----
-
-## 📊 Estadísticas del repositorio
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://img.shields.io/github/stars/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&color=7c3aed">
+<br>
+<strong>Estrellas</strong>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/github/forks/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&color=2563eb">
+<br>
+<strong>Forks</strong>
+</td>
+<td align="align" width="25%">
+<img src="https://img.shields.io/github/issues/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&color=0891b2">
+<br>
+<strong>Issues</strong>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/github/watchers/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=for-the-badge&logo=github&color=059669">
+<br>
+<strong>Observadores</strong>
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-[![Estrellas](https://img.shields.io/github/stars/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=flat-square&label=Estrellas&logo=github)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/stargazers)
-[![Forks](https://img.shields.io/github/forks/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=flat-square&label=Forks&logo=github)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/forks)
-[![Issues](https://img.shields.io/github/issues/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=flat-square&label=Issues&logo=github)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/issues)
-[![Watchers](https://img.shields.io/github/watchers/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=flat-square&label=Watchers&logo=github)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/watchers)
-[![Lenguaje principal](https://img.shields.io/github/languages/top/MasterYHONATAN/KUSKA-Ayacucho-Huamanga?style=flat-square&logo=github&label=Lenguaje)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga)
+### 📈 Actividad general
+
+<img src="https://repobeats.axiom.co/api/embed/MasterYHONATAN-KUSKA-Ayacucho-Huamanga.svg" width="100%" alt="Actividad del repositorio">
+
+### 🧑‍💻 Distribución de lenguajes
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MasterYHONATAN&repo=KUSKA-Ayacucho-Huamanga&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes utilizados">
 
 </div>
 
-Los gráficos de GitHub se actualizarán automáticamente al cambiar las estrellas, forks, issues, commits o los lenguajes detectados.
-
 ---
 
-## 🚀 Instalación
+## 🧭 Indicadores del proyecto
 
-1. Abre una terminal.
-2. Clona el repositorio:
-
-```bash
-git clone https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga.git
-```
-
-3. Ingresa al directorio:
-
-```bash
-cd KUSKA-Ayacucho-Huamanga
-```
-
-Reemplaza esta sección con las instrucciones específicas cuando agregues el framework, dependencias y archivos de ejecución del proyecto.
+| Estado | Indicador |
+|:---:|:---|
+| 🚧 | Proyecto en construcción |
+| 🌐 | Plataforma para Ayacucho - Huamanga |
+| 🤝 | Orientado a la colaboración comunitaria |
+| 🔓 | Repositorio público |
+| 📚 | Documentación en desarrollo |
 
 ---
 
 ## 🛠️ Tecnologías
 
-Las tecnologías utilizadas aparecerán aquí conforme se incorpore el código al proyecto.
+Los iconos aparecerán aquí cuando agregues el código correspondiente al proyecto:
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,php,mysql,mongodb,git,github,vscode&perline=7" alt="Tecnologías recomendadas">
+
+</div>
 
 ---
 
-## 🗂️ Estado del proyecto
+## 🚀 Instalación
 
-🚧 **Proyecto en construcción**
+```bash
+git clone https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga.git
+cd KUSKA-Ayacucho-Huamanga
+```
 
-Actualmente el repositorio se encuentra en una fase inicial y continuará creciendo con nuevas funcionalidades.
+> Cuando tengas un framework configurado, agrega aquí las instrucciones reales para instalar dependencias y ejecutar la aplicación.
 
 ---
 
-## 🤝 Contribuciones
+## 🤝 Cómo colaborar
 
-Las contribuciones son muy bienvenidas.
-
+```text
 1. Haz un fork del repositorio.
-2. Crea una rama:
+2. Crea una rama para tu cambio.
+3. Realiza y prueba las modificaciones.
+4. Envía un Pull Request.
+```
 
 ```bash
 git checkout -b feature/nueva-funcionalidad
-```
-
-3. Realiza tus cambios.
-4. Guarda los cambios:
-
-```bash
 git add .
 git commit -m "feat: agregar nueva funcionalidad"
 git push origin feature/nueva-funcionalidad
 ```
 
-5. Abre un Pull Request desde GitHub.
+Si encuentras un error o tienes una propuesta:
 
-También puedes [abrir un issue](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/issues/new) para reportar errores o proponer ideas.
+[![Abrir issue](https://img.shields.io/badge/Abrir-Issue-red?style=for-the-badge&logo=github)](https://github.com/MasterYHONATAN/KUSKA-Ayacucho-Huamanga/issues/new)
 
 ---
 
-## 📬 Contacto
+## 📍 Estado
 
-Proyecto creado por [@MasterYHONATAN](https://github.com/MasterYHONATAN).
+<table>
+<tr>
+<td align="center">
+
+### 🚧
+
+Fase inicial
+
+</td>
+<td align="center">
+
+### 🏗️
+
+Arquitectura en construcción
+
+</td>
+<td align="center">
+
+### 🌱
+
+Proyecto en crecimiento
+
+</td>
+<td align="center">
+
+### 🤝
+
+Abierto a colaboraciones
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📄 Licencia
 
-Este repositorio todavía no tiene una licencia definida.
+Este repositorio aún no tiene una licencia definida.
 
 Hasta que se agregue un archivo `LICENSE`, el autor conserva todos los derechos sobre el código.
 
@@ -128,6 +197,12 @@ Hasta que se agregue un archivo `LICENSE`, el autor conserva todos los derechos 
 
 <div align="center">
 
-Hecho con ❤️ para Ayacucho - Huamanga
+### Conectando a Ayacucho - Huamanga
+
+<a href="https://github.com/MasterYHONATAN">
+<img src="https://img.shields.io/badge/@MasterYHONATAN-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de GitHub">
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0891b2&height=120&section=footer" width="100%" alt="Decoración final">
 
 </div>
